@@ -3,6 +3,9 @@ name: python-pylint
 on:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: [self-hosted, technical-documentation-ai]
